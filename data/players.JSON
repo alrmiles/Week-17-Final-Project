@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name":"Calvin Heimburg",
+    "team": "Innova",
+    "hp":100,
+    "img":"images/calvin.png",
+    "moves": [
+      { "name": "Push Putt","type": "All","power": 25,"accuracy": 90},
+      { "name": "Low Ceiling Shot","type": "Calvin","power": 35,"accuracy": 80},
+      { "name": "Destroyer","type": "Innova","power": 60,"accuracy": 50}
+    ]
+
+  },
+  {
+    "id": 2,
+    "name":"Gannon Buhr",
+    "team": "Discmania",
+    "hp":90,
+    "img":"images/gannon.png",
+    "moves": [
+      { "name": "Spin Putt","type": "All","power": 30,"accuracy": 80},
+      { "name": "Clutch Factor","type": "All","power": 25,"accuracy": 95},
+      { "name": "DD3","type": "Discmania","power": 55,"accuracy": 55}
+    ]
+
+  },
+  {
+    "id": 3,
+    "name":"Paul McBeth",
+    "team": "Discraft",
+    "hp":110,
+    "img":"images/paul.png",
+    "moves": [
+      { "name": "Athena Drive","type": "Paul","power": 40,"accuracy": 75},
+      { "name": "Clutch Factor","type": "All","power": 25,"accuracy": 95},
+      { "name": "Zone Upshot","type": "Discraft","power": 35,"accuracy": 85}
+    ]
+
+  },
+  {
+    "id": 4,
+    "name":"Simon Lizotte",
+    "team": "MVP",
+    "hp":100,
+    "img":"images/simon.png",
+    "moves": [
+      { "name": "Simon Line","type": "Simon","power": 80,"accuracy": 40},
+      { "name": "Spin Putt","type": "All","power": 30,"accuracy": 80},
+      { "name": "Epic Branding","type": "MVP","power": 35,"accuracy": 70}
+    ]
+
+  },
+  {
+    "id": 5,
+    "name":"2x Tyler Fischer",
+    "team": "TSA",
+    "hp":90,
+    "img":"images/tyler.png",
+    "moves": [
+      { "name": "Plume Mantra Hyzer Flip","type": "Tyler","power": 55,"accuracy": 55},
+      { "name": "Glow Omen Forehand","type": "TSA","power": 40,"accuracy": 75},
+      { "name": "Push Putt","type": "All","power": 20,"accuracy": 100}
+    ]
+
+  },
+  {
+    "id": 6,
+    "name":"Ricky Wysocki",
+    "team": "Discraft",
+    "hp":105,
+    "img":"images/ricky.png",
+    "moves": [
+      { "name": "Forehand Smash","type": "Ricky","power": 65,"accuracy": 50},
+      { "name": "Zone Upshot","type": "Discraft","power": 35,"accuracy": 85},
+      { "name": "Push Putt","type": "All","power": 20,"accuracy": 100}
+    ]
+
+  }
+]

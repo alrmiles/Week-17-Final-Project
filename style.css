@@ -1,0 +1,64 @@
+#wrapper{
+    max-width: 1200px;
+    margin:0 auto;
+}
+.allCards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+    margin-top:20px;
+
+}
+.playerCard{
+    text-align: center;
+    box-sizing:border-box;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+.playerCard h2{
+    white-space: normal;
+    font-size:12pt;
+
+}
+.headers{
+    text-align: center;
+    align-items:center;
+    display:flex;
+}
+
+.Innova{
+    background-color: #1e3a5f;
+    border-color:#4ea8de;
+    border-width:5px;
+    border-style: solid;
+    color:white;
+}
+.Discraft{
+    background-color: #5c1a1b;
+    border-color:#e63946;
+    border-width:5px;
+    border-style: solid;
+    color:whitesmoke;
+}
+.Discmania{
+    background-color: #1f4e3d;
+    border-color:#52b788;
+    border-width:5px;
+    border-style: solid;
+    color:deeppink;
+}
+.MVP{
+    background-color: #2b2d42;
+    border-color:#8d99ae;
+    border-width:5px;
+    border-style: solid;
+    color: #BF6B04
+}
+.TSA{
+    background-color: #3c1e5c;
+    border-color:#9d4edd;
+    border-width:5px;
+    border-style: solid;
+    color: #BFBB00
+}
